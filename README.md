@@ -31,11 +31,14 @@ universal-direcciones/
 │   └── styles.css  # Estilos: rojo #dd3333, encabezado celeste #d9edf7, fuente Outfit
 ├── js/
 │   └── main.js     # Buscador, enlaces a Maps y año del pie
+├── assets/
+│   └── logo-universal-header.png
 └── README.md
 ```
 
-El logo y la foto de la fachada se cargan desde el sitio original
-(`universal.org.uy`), igual que en la página fuente. Los colores, la tipografía
+El logo se guarda localmente en `assets/` (el sitio original no permite
+cargarlo desde `localhost`) y la foto de la fachada se carga desde
+`universal.org.uy`, igual que en la página fuente. Los colores, la tipografía
 (Outfit) y el degradé azul del encabezado replican el tema SmartMag original.
 
 ## Cómo verla
