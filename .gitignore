@@ -1,0 +1,8 @@
+# Sistema operativo / editores
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Servidor local / logs
+*.log
