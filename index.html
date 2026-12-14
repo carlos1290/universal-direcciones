@@ -4,11 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Direcciones – Iglesia Universal Uruguay</title>
-  <meta name="description" content="Direcciones de la Iglesia Universal en Uruguay: sede principal en Montevideo, barrios de Montevideo, Canelones e interior del país." />
+  <meta name="description" content="Mapa interactivo de las 55 iglesias de la Iglesia Universal en Uruguay. Encontrá la más cercana a tu dirección y abrí la ruta en Google Maps." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
+  <link rel="stylesheet" href="vendor/leaflet-markercluster/MarkerCluster.css" />
+  <link rel="stylesheet" href="vendor/leaflet-markercluster/MarkerCluster.Default.css" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css?v=1" />
+  <!-- INICIO JSONLD -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Direcciones – Iglesia Universal Uruguay","url":"https://carlos1290.github.io/universal-direcciones/","inLanguage":"es","description":"Mapa interactivo de las 55 iglesias de la Iglesia Universal en Uruguay."},{"@type":"Church","name":"Iglesia Universal – Catedral – Entrada principal","url":"https://carlos1290.github.io/universal-direcciones/#catedral-entrada","address":{"@type":"PostalAddress","streetAddress":"Av. 18 de Julio 2025 entre Pablo de María y Martín C. Martínez","addressLocality":"Montevideo","addressRegion":"Montevideo","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.900195,"longitude":-56.171942}},{"@type":"Church","name":"Iglesia Universal – Catedral – Estacionamiento","url":"https://carlos1290.github.io/universal-direcciones/#catedral-estacionamiento","address":{"@type":"PostalAddress","streetAddress":"Colonia 2020 esq. Martín C. Martínez","addressLocality":"Montevideo","addressRegion":"Montevideo","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.899419,"longitude":-56.172477}},{"@type":"Church","name":"Iglesia Universal – Unión","url":"https://carlos1290.github.io/universal-direcciones/#union","address":{"@type":"PostalAddress","streetAddress":"Av. 8 de Octubre 3865","addressLocality":"Montevideo","addressRegion":"Montevideo","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.873795,"longitude":-56.138598}},{"@type":"Church","name":"Iglesia Universal – Punta de Rieles","url":"https://carlos1290.github.io/universal-direcciones/#punta-de-rieles","address":{"@type":"PostalAddress","streetAddress":"Camino Maldonado 6965","addressLocality":"Montevideo","addressRegion":"Montevideo","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.837802,"longitude":-56.117922}},{"@type":"Church","name":"Iglesia Universal – Paso Molino","url":"https://carlos1290.github.io/universal-direcciones/#paso-molino","address":{"@type":"PostalAddress","streetAddress":"San Quintín 4290","addressLocality":"Montevideo","addressRegion":"Montevideo","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.854657,"longitude":-56.221556}},{"@type":"Church","name":"Iglesia Universal – Colón","url":"https://carlos1290.github.io/universal-direcciones/#colon","address":{"@type":"PostalAddress","streetAddress":"Av. Eugenio Garzón 2021 esq. Margarita","addressLocality":"Montevideo","addressRegion":"Montevideo","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.807882,"longitude":-56.221223}},{"@type":"Church","name":"Iglesia Universal – Sayago","url":"https://carlos1290.github.io/universal-direcciones/#sayago","address":{"@type":"PostalAddress","streetAddress":"Camino Ariel 4778","addressLocality":"Montevideo","addressRegion":"Montevideo","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.833983,"longitude":-56.215713}},{"@type":"Church","name":"Iglesia Universal – Cerro","url":"https://carlos1290.github.io/universal-direcciones/#cerro","address":{"@type":"PostalAddress","streetAddress":"Av. Carlos María Ramírez 1575","addressLocality":"Montevideo","addressRegion":"Montevideo","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.873848,"longitude":-56.248429}},{"@type":"Church","name":"Iglesia Universal – Paso de la Arena","url":"https://carlos1290.github.io/universal-direcciones/#paso-de-la-arena","address":{"@type":"PostalAddress","streetAddress":"Cno. Tomkinson 2381, local 8","addressLocality":"Montevideo","addressRegion":"Montevideo","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.836004,"longitude":-56.271814}},{"@type":"Church","name":"Iglesia Universal – Piedras Blancas","url":"https://carlos1290.github.io/universal-direcciones/#piedras-blancas","address":{"@type":"PostalAddress","streetAddress":"Av. Belloni 4562","addressLocality":"Montevideo","addressRegion":"Montevideo","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.820032,"longitude":-56.139602}},{"@type":"Church","name":"Iglesia Universal – Punta de Manga","url":"https://carlos1290.github.io/universal-direcciones/#punta-de-manga","address":{"@type":"PostalAddress","streetAddress":"Av. Belloni 6285","addressLocality":"Montevideo","addressRegion":"Montevideo","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.783545,"longitude":-56.135985}},{"@type":"Church","name":"Iglesia Universal – Cerrito","url":"https://carlos1290.github.io/universal-direcciones/#cerrito","address":{"@type":"PostalAddress","streetAddress":"Av. General Flores 4140 esq. Serrato","addressLocality":"Montevideo","addressRegion":"Montevideo","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.85429,"longitude":-56.161672}},{"@type":"Church","name":"Iglesia Universal – Atlántida","url":"https://carlos1290.github.io/universal-direcciones/#atlantida","address":{"@type":"PostalAddress","streetAddress":"República de Chile y calle 18","addressLocality":"Atlántida","addressRegion":"Canelones","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.776144,"longitude":-55.759876}},{"@type":"Church","name":"Iglesia Universal – Canelones","url":"https://carlos1290.github.io/universal-direcciones/#canelones","address":{"@type":"PostalAddress","streetAddress":"Tomás Berreta esq. Francisco Soca","addressLocality":"Canelones","addressRegion":"Canelones","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.52424,"longitude":-56.28175}},{"@type":"Church","name":"Iglesia Universal – Pando","url":"https://carlos1290.github.io/universal-direcciones/#pando","address":{"@type":"PostalAddress","streetAddress":"Wilson Ferreira Aldunate 1123","addressLocality":"Pando","addressRegion":"Canelones","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.721259,"longitude":-55.958742}},{"@type":"Church","name":"Iglesia Universal – Lagomar","url":"https://carlos1290.github.io/universal-direcciones/#lagomar","address":{"@type":"PostalAddress","streetAddress":"Km 22.100 de la Av. Giannastassio","addressLocality":"Lagomar","addressRegion":"Canelones","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.83679,"longitude":-55.98567}},{"@type":"Church","name":"Iglesia Universal – San Ramón","url":"https://carlos1290.github.io/universal-direcciones/#san-ramon","address":{"@type":"PostalAddress","streetAddress":"José Pedro Varela 1468","addressLocality":"San Ramón","addressRegion":"Canelones","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.290646,"longitude":-55.958492}},{"@type":"Church","name":"Iglesia Universal – Toledo","url":"https://carlos1290.github.io/universal-direcciones/#toledo","address":{"@type":"PostalAddress","streetAddress":"Ruta 6 km 23.200","addressLocality":"Toledo","addressRegion":"Canelones","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.73409,"longitude":-56.09147}},{"@type":"Church","name":"Iglesia Universal – Paso Carrasco","url":"https://carlos1290.github.io/universal-direcciones/#paso-carrasco","address":{"@type":"PostalAddress","streetAddress":"Wilson Ferreira Aldunate 12","addressLocality":"Paso Carrasco","addressRegion":"Canelones","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.864331,"longitude":-56.058043}},{"@type":"Church","name":"Iglesia Universal – Las Piedras","url":"https://carlos1290.github.io/universal-direcciones/#las-piedras","address":{"@type":"PostalAddress","streetAddress":"Leandro Gómez 581 esq. Av. Artigas","addressLocality":"Las Piedras","addressRegion":"Canelones","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.726777,"longitude":-56.214362}},{"@type":"Church","name":"Iglesia Universal – Artigas","url":"https://carlos1290.github.io/universal-direcciones/#artigas","address":{"@type":"PostalAddress","streetAddress":"Av. Coronel Carlos Lecueder 533","addressLocality":"Artigas","addressRegion":"Artigas","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-30.403615,"longitude":-56.468406}},{"@type":"Church","name":"Iglesia Universal – Ansina","url":"https://carlos1290.github.io/universal-direcciones/#ansina","address":{"@type":"PostalAddress","streetAddress":"Ruta 26 y Bvar. Artigas","addressLocality":"Ansina","addressRegion":"Tacuarembó","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-31.874765,"longitude":-55.473035}},{"@type":"Church","name":"Iglesia Universal – Bella Unión","url":"https://carlos1290.github.io/universal-direcciones/#bella-union","address":{"@type":"PostalAddress","streetAddress":"Gral. Fructuoso Rivera 1723 esq. San José","addressLocality":"Bella Unión","addressRegion":"Artigas","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-30.259258,"longitude":-57.59962}},{"@type":"Church","name":"Iglesia Universal – Chuy","url":"https://carlos1290.github.io/universal-direcciones/#chuy","address":{"@type":"PostalAddress","streetAddress":"Arroyo San Miguel 176","addressLocality":"Chuy","addressRegion":"Rocha","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-33.693923,"longitude":-53.458009}},{"@type":"Church","name":"Iglesia Universal – Carmelo","url":"https://carlos1290.github.io/universal-direcciones/#carmelo","address":{"@type":"PostalAddress","streetAddress":"19 de Abril 632","addressLocality":"Carmelo","addressRegion":"Colonia","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-33.99323,"longitude":-58.28247}},{"@type":"Church","name":"Iglesia Universal – Colonia","url":"https://carlos1290.github.io/universal-direcciones/#colonia","address":{"@type":"PostalAddress","streetAddress":"Intendente Suárez 184 entre 18 de Julio y Gral. Flores","addressLocality":"Colonia del Sacramento","addressRegion":"Colonia","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.471028,"longitude":-57.847095}},{"@type":"Church","name":"Iglesia Universal – Dolores","url":"https://carlos1290.github.io/universal-direcciones/#dolores","address":{"@type":"PostalAddress","streetAddress":"Dr. Adalberto Schuster 1275 esq. 18 de Julio","addressLocality":"Dolores","addressRegion":"Soriano","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-33.531325,"longitude":-58.216234}},{"@type":"Church","name":"Iglesia Universal – Durazno","url":"https://carlos1290.github.io/universal-direcciones/#durazno","address":{"@type":"PostalAddress","streetAddress":"Av. 19 de Abril 928","addressLocality":"Durazno","addressRegion":"Durazno","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-33.37603,"longitude":-56.525007}},{"@type":"Church","name":"Iglesia Universal – Florida","url":"https://carlos1290.github.io/universal-direcciones/#florida","address":{"@type":"PostalAddress","streetAddress":"Independencia 752 esq. Juan I. Cardoso","addressLocality":"Florida","addressRegion":"Florida","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.10136,"longitude":-56.21475}},{"@type":"Church","name":"Iglesia Universal – Fray Bentos","url":"https://carlos1290.github.io/universal-direcciones/#fray-bentos","address":{"@type":"PostalAddress","streetAddress":"18 de Julio 2011 esq. Wilson Ferreira","addressLocality":"Fray Bentos","addressRegion":"Río Negro","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-33.126768,"longitude":-58.299312}},{"@type":"Church","name":"Iglesia Universal – Juan Lacaze","url":"https://carlos1290.github.io/universal-direcciones/#juan-lacaze","address":{"@type":"PostalAddress","streetAddress":"Av. Artigas 465","addressLocality":"Juan Lacaze","addressRegion":"Colonia","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.432826,"longitude":-57.441428}},{"@type":"Church","name":"Iglesia Universal – Lascano","url":"https://carlos1290.github.io/universal-direcciones/#lascano","address":{"@type":"PostalAddress","streetAddress":"Calle Rocha 1169","addressLocality":"Lascano","addressRegion":"Rocha","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-33.673347,"longitude":-54.207947}},{"@type":"Church","name":"Iglesia Universal – Maldonado","url":"https://carlos1290.github.io/universal-direcciones/#maldonado","address":{"@type":"PostalAddress","streetAddress":"Sarandí 1037 esq. Román Bergalli","addressLocality":"Maldonado","addressRegion":"Maldonado","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.90472,"longitude":-54.957894}},{"@type":"Church","name":"Iglesia Universal – Melo","url":"https://carlos1290.github.io/universal-direcciones/#melo","address":{"@type":"PostalAddress","streetAddress":"Dr. Luis Alberto de Herrera 560 esq. Ansina","addressLocality":"Melo","addressRegion":"Cerro Largo","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-32.369545,"longitude":-54.171767}},{"@type":"Church","name":"Iglesia Universal – Mercedes","url":"https://carlos1290.github.io/universal-direcciones/#mercedes","address":{"@type":"PostalAddress","streetAddress":"Calle Colón 619","addressLocality":"Mercedes","addressRegion":"Soriano","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-33.254178,"longitude":-58.029375}},{"@type":"Church","name":"Iglesia Universal – Minas","url":"https://carlos1290.github.io/universal-direcciones/#minas","address":{"@type":"PostalAddress","streetAddress":"25 de Mayo 579 entre 18 de Julio y Washington Beltrán","addressLocality":"Minas","addressRegion":"Lavalleja","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.376373,"longitude":-55.236422}},{"@type":"Church","name":"Iglesia Universal – Minas de Corrales","url":"https://carlos1290.github.io/universal-direcciones/#minas-de-corrales","address":{"@type":"PostalAddress","streetAddress":"Av. Dr. Davison (al lado del BROU)","addressLocality":"Minas de Corrales","addressRegion":"Rivera","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-31.56916,"longitude":-55.47302}},{"@type":"Church","name":"Iglesia Universal – Paso de los Toros","url":"https://carlos1290.github.io/universal-direcciones/#paso-de-los-toros","address":{"@type":"PostalAddress","streetAddress":"Ángela B. de López 434","addressLocality":"Paso de los Toros","addressRegion":"Tacuarembó","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-32.810077,"longitude":-56.520065}},{"@type":"Church","name":"Iglesia Universal – Paysandú","url":"https://carlos1290.github.io/universal-direcciones/#paysandu","address":{"@type":"PostalAddress","streetAddress":"Sarandí 1116 bis esquina 19 de Abril","addressLocality":"Paysandú","addressRegion":"Paysandú","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-32.319249,"longitude":-58.084042}},{"@type":"Church","name":"Iglesia Universal – Piriápolis","url":"https://carlos1290.github.io/universal-direcciones/#piriapolis","address":{"@type":"PostalAddress","streetAddress":"Av. Francisco Piria 920 esq. Tucumán","addressLocality":"Piriápolis","addressRegion":"Maldonado","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.873095,"longitude":-55.276674}},{"@type":"Church","name":"Iglesia Universal – Playa Pascual","url":"https://carlos1290.github.io/universal-direcciones/#playa-pascual","address":{"@type":"PostalAddress","streetAddress":"Zorrilla de San Martín esq. Av. Río de la Plata (Parada 7)","addressLocality":"Playa Pascual","addressRegion":"San José","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.748326,"longitude":-56.451966}},{"@type":"Church","name":"Iglesia Universal – Río Branco","url":"https://carlos1290.github.io/universal-direcciones/#rio-branco","address":{"@type":"PostalAddress","streetAddress":"Virrey Arredondo 1198","addressLocality":"Río Branco","addressRegion":"Cerro Largo","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-32.592973,"longitude":-53.383131}},{"@type":"Church","name":"Iglesia Universal – Rivera","url":"https://carlos1290.github.io/universal-direcciones/#rivera","address":{"@type":"PostalAddress","streetAddress":"Av. Sarandí 982 esq. Presidente Viera","addressLocality":"Rivera","addressRegion":"Rivera","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-30.901589,"longitude":-55.541083}},{"@type":"Church","name":"Iglesia Universal – Rocha","url":"https://carlos1290.github.io/universal-direcciones/#rocha","address":{"@type":"PostalAddress","streetAddress":"25 de Agosto 128 frente a Callejuela José Ribot","addressLocality":"Rocha","addressRegion":"Rocha","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.479383,"longitude":-54.335588}},{"@type":"Church","name":"Iglesia Universal – Salto","url":"https://carlos1290.github.io/universal-direcciones/#salto","address":{"@type":"PostalAddress","streetAddress":"Uruguay 1529","addressLocality":"Salto","addressRegion":"Salto","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-31.388409,"longitude":-57.955265}},{"@type":"Church","name":"Iglesia Universal – San Carlos","url":"https://carlos1290.github.io/universal-direcciones/#san-carlos","address":{"@type":"PostalAddress","streetAddress":"Treinta y Tres 1036 entre Ituzaingó y Alvariza","addressLocality":"San Carlos","addressRegion":"Maldonado","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.791459,"longitude":-54.920577}},{"@type":"Church","name":"Iglesia Universal – San Gregorio","url":"https://carlos1290.github.io/universal-direcciones/#san-gregorio","address":{"@type":"PostalAddress","streetAddress":"Calle Artigas 222 esq. Guerra","addressLocality":"San Gregorio","addressRegion":"Tacuarembó","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-32.6167,"longitude":-55.9167}},{"@type":"Church","name":"Iglesia Universal – Sarandí del Yí","url":"https://carlos1290.github.io/universal-direcciones/#sarandi-del-yi","address":{"@type":"PostalAddress","streetAddress":"Dr. Petrini esq. Sosa Bernadet","addressLocality":"Sarandí del Yí","addressRegion":"Durazno","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-33.340493,"longitude":-55.623789}},{"@type":"Church","name":"Iglesia Universal – San José","url":"https://carlos1290.github.io/universal-direcciones/#san-jose","address":{"@type":"PostalAddress","streetAddress":"25 de Mayo 614","addressLocality":"San José de Mayo","addressRegion":"San José","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.338474,"longitude":-56.713366}},{"@type":"Church","name":"Iglesia Universal – Tacuarembó","url":"https://carlos1290.github.io/universal-direcciones/#tacuarembo","address":{"@type":"PostalAddress","streetAddress":"Luis Batlle Berres 256 esq. Gral. Flores","addressLocality":"Tacuarembó","addressRegion":"Tacuarembó","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-31.709151,"longitude":-55.979093}},{"@type":"Church","name":"Iglesia Universal – Tranqueras","url":"https://carlos1290.github.io/universal-direcciones/#tranqueras","address":{"@type":"PostalAddress","streetAddress":"Dr. Dellepiane S/N esq. Brasil y Gral. Rivera","addressLocality":"Tranqueras","addressRegion":"Rivera","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-31.190836,"longitude":-55.768015}},{"@type":"Church","name":"Iglesia Universal – Trinidad","url":"https://carlos1290.github.io/universal-direcciones/#trinidad","address":{"@type":"PostalAddress","streetAddress":"Gral. Fructuoso Rivera 605 bis","addressLocality":"Trinidad","addressRegion":"Flores","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-33.523507,"longitude":-56.900948}},{"@type":"Church","name":"Iglesia Universal – Treinta y Tres","url":"https://carlos1290.github.io/universal-direcciones/#treinta-y-tres","address":{"@type":"PostalAddress","streetAddress":"Pantaleón Artigas 1125","addressLocality":"Treinta y Tres","addressRegion":"Treinta y Tres","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-33.229304,"longitude":-54.386636}},{"@type":"Church","name":"Iglesia Universal – Vichadero","url":"https://carlos1290.github.io/universal-direcciones/#vichadero","address":{"@type":"PostalAddress","streetAddress":"Uruguay 172","addressLocality":"Vichadero","addressRegion":"Rivera","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-31.775821,"longitude":-54.689378}},{"@type":"Church","name":"Iglesia Universal – Young","url":"https://carlos1290.github.io/universal-direcciones/#young","address":{"@type":"PostalAddress","streetAddress":"18 de Julio 1932","addressLocality":"Young","addressRegion":"Río Negro","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-32.699702,"longitude":-57.626056}}]}</script>
+  <!-- FIN JSONLD -->
 </head>
 <body>
 
@@ -20,7 +27,7 @@
         <a href="https://www.instagram.com/universaluruguay/" target="_blank" rel="noopener">Instagram</a>
         <a href="https://www.youtube.com/@iurduruguay" target="_blank" rel="noopener">YouTube</a>
       </nav>
-      <a class="topbar-search" href="#buscar">Ir al buscador</a>
+      <a class="topbar-search" href="#mapa">Ir al mapa</a>
     </div>
   </div>
 
@@ -28,7 +35,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="logo" href="https://universal.org.uy/" title="Iglesia Universal Uruguay">
-        <img src="assets/logo-universal-header.png" alt="Iglesia Universal Uruguay" />
+        <img src="assets/logo-universal-header.png" alt="Iglesia Universal Uruguay" width="420" height="120" />
       </a>
       <a class="btn-donar" href="https://universal.org.uy/patrocinadores/donar/" target="_blank" rel="noopener">Donar</a>
     </div>
@@ -48,148 +55,78 @@
     </nav>
   </header>
 
-  <main class="container main">
-    <article>
+  <main class="main">
+    <div class="container">
+
       <figure class="hero">
         <img src="https://i0.wp.com/universal.org.uy/wp-content/uploads/2025/07/fachada-catedral-ok.png?w=1498&amp;ssl=1"
-             alt="Fachada de la Catedral" width="1498" height="843" />
+             srcset="https://i0.wp.com/universal.org.uy/wp-content/uploads/2025/07/fachada-catedral-ok.png?w=640&amp;ssl=1 640w,
+                     https://i0.wp.com/universal.org.uy/wp-content/uploads/2025/07/fachada-catedral-ok.png?w=1024&amp;ssl=1 1024w,
+                     https://i0.wp.com/universal.org.uy/wp-content/uploads/2025/07/fachada-catedral-ok.png?w=1498&amp;ssl=1 1498w"
+             sizes="(max-width: 1200px) 100vw, 1140px"
+             alt="Fachada de la Catedral de la Iglesia Universal en Montevideo" width="1498" height="843"
+             fetchpriority="high" decoding="async" />
       </figure>
 
-      <h1>Direcciones</h1>
+      <section class="mapa-seccion" aria-label="Mapa de iglesias y buscador de la más cercana">
+        <div class="mapa-app">
+          <div id="mapa" class="mapa" role="region" aria-label="Mapa interactivo de las 55 iglesias en Uruguay">
+            <div class="leyenda" aria-hidden="true">
+              <span><i style="--pin:#111111"></i>Sede</span>
+              <span><i style="--pin:#dd3333"></i>Montevideo</span>
+              <span><i style="--pin:#e67e22"></i>Canelones</span>
+              <span><i style="--pin:#203560"></i>Interior</span>
+            </div>
+          </div>
 
-      <div class="buscador" id="buscar">
-        <label for="filtro">Buscar por barrio, ciudad o dirección</label>
-        <input type="search" id="filtro" placeholder="Ej.: Cerro, Pando, Rivera…" autocomplete="off" />
-        <p class="contador" id="contador" aria-live="polite"></p>
-      </div>
+          <aside class="panel" aria-label="Buscador de iglesia cercana">
+            <div class="panel-head">
+              <h1>Encontrá tu iglesia</h1>
+              <p>Escribí tu dirección o usá tu ubicación para ver la más cercana.</p>
+            </div>
 
-      <nav class="saltos" aria-label="Ir a sección">
-        <a href="#sede-principal">Sede Principal</a>
-        <a href="#montevideo">Montevideo</a>
-        <a href="#canelones">Canelones</a>
-        <a href="#interior">Interior</a>
-      </nav>
+            <form id="form-busqueda" class="buscador" novalidate>
+              <label for="dir-input">Tu dirección</label>
+              <div class="campo">
+                <input id="dir-input" name="direccion" type="search"
+                       placeholder="Ej.: Av. 18 de Julio 2025, Montevideo" autocomplete="street-address" />
+                <button type="submit" class="btn-primario">Buscar</button>
+              </div>
+            </form>
 
-      <!-- Sede principal -->
-      <section class="seccion" id="sede-principal">
-        <h2>Sede Principal / Catedral</h2>
-        <div class="tabla-wrap">
-          <table class="tablepress">
-            <caption class="sr-only">Entrada principal y estacionamiento de la sede central</caption>
-            <tbody>
-              <tr>
-                <td class="lugar">Entrada Principal</td>
-                <td class="direccion">Av. 18 De Julio 2025 Entre Pablo de María y Martín C. Martinez</td>
-              </tr>
-              <tr>
-                <td class="lugar">Estacionamiento</td>
-                <td class="direccion">Colonia 2020 Esq. Martín C. Martinez</td>
-              </tr>
-            </tbody>
-          </table>
+            <button type="button" class="btn-secundario btn-geo" id="btn-geo">
+              <span aria-hidden="true">📍</span> Usar mi ubicación
+            </button>
+
+            <p class="estado" id="estado" role="status" aria-live="polite">Elegí una iglesia en el mapa o buscá tu dirección.</p>
+
+            <section class="ruta-info" id="ruta-info" hidden aria-live="polite"></section>
+
+            <div class="resultados-head" id="resultados-head" hidden>
+              <h2>Más cercanas</h2>
+              <button type="button" class="btn-texto" id="btn-limpiar">Limpiar</button>
+            </div>
+            <ol class="resultados" id="resultados"></ol>
+
+            <p class="atribucion">
+              Mapa © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>
+              · Rutas <a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM</a>
+            </p>
+          </aside>
         </div>
+
+        <details class="listado" id="listado-detalle">
+          <summary>Ver las 55 direcciones en lista</summary>
+          <div id="listado" class="listado-contenido"></div>
+        </details>
+
+        <noscript>
+          <p class="aviso-noscript">El mapa necesita JavaScript. Podés ver todas las direcciones en
+            <a href="https://universal.org.uy/direcciones/">universal.org.uy/direcciones</a>.</p>
+        </noscript>
       </section>
 
-      <!-- Barrios de Montevideo -->
-      <section class="seccion" id="montevideo">
-        <h2>Direcciones en Montevideo</h2>
-        <div class="tabla-wrap">
-          <table class="tablepress">
-            <caption class="sr-only">Direcciones por barrio en Montevideo</caption>
-            <thead>
-              <tr><th scope="col">Barrio</th><th scope="col">Dirección</th></tr>
-            </thead>
-            <tbody>
-              <tr><td class="lugar">UNIÓN</td><td class="direccion">Av. 8 De Octubre N° 3865</td></tr>
-              <tr><td class="lugar">PUNTA DE RIELES</td><td class="direccion">Camino Maldonado N° 6965</td></tr>
-              <tr><td class="lugar">PASO MOLINO</td><td class="direccion">San Quintín N° 4290</td></tr>
-              <tr><td class="lugar">COLÓN</td><td class="direccion">Av. Eugenio Garzón N° 2021 esq. Margarita</td></tr>
-              <tr><td class="lugar">SAYAGO</td><td class="direccion">Camino Ariel N° 4778</td></tr>
-              <tr><td class="lugar">CERRO</td><td class="direccion">Av. Carlos María Ramírez N° 1575</td></tr>
-              <tr><td class="lugar">PASO DE LA ARENA</td><td class="direccion">Cno Tomkinson N° 2381, local 8</td></tr>
-              <tr><td class="lugar">PIEDRAS BLANCAS</td><td class="direccion">Av. Belloni N° 4562</td></tr>
-              <tr><td class="lugar">PUNTA DE MANGA</td><td class="direccion">Av. Belloni N° 6285</td></tr>
-              <tr><td class="lugar">CERRITO</td><td class="direccion">Av. General Flores N° 4140 esq. Serrato</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <!-- Canelones -->
-      <section class="seccion" id="canelones">
-        <h2>Direcciones en Canelones</h2>
-        <div class="tabla-wrap">
-          <table class="tablepress">
-            <caption class="sr-only">Direcciones por ciudad en Canelones</caption>
-            <thead>
-              <tr><th scope="col">Ciudad</th><th scope="col">Dirección</th></tr>
-            </thead>
-            <tbody>
-              <tr><td class="lugar">ATLÁNTIDA</td><td class="direccion">Republica de Chile y calle 18</td></tr>
-              <tr><td class="lugar">CANELONES</td><td class="direccion">Tomas Berreta esq. Francisco Soca</td></tr>
-              <tr><td class="lugar">PANDO</td><td class="direccion">Calle Wilson Ferreira Aldunate N° 1123</td></tr>
-              <tr><td class="lugar">LAGOMAR</td><td class="direccion">Km 22.100 de la Av. Giannastassio</td></tr>
-              <tr><td class="lugar">SAN RAMÓN</td><td class="direccion">José Pedro Varela N° 1468</td></tr>
-              <tr><td class="lugar">TOLEDO</td><td class="direccion">Ruta 6 km 23.200</td></tr>
-              <tr><td class="lugar">PASO CARRASCO</td><td class="direccion">Wilson Ferreira Aldunate N° 12</td></tr>
-              <tr><td class="lugar">LAS PIEDRAS</td><td class="direccion">Leandro Gómez N° 581 esq. Av. Artigas</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <!-- Interior -->
-      <section class="seccion" id="interior">
-        <h2>Direcciones en el Interior</h2>
-        <div class="tabla-wrap">
-          <table class="tablepress">
-            <caption class="sr-only">Direcciones por departamento y ciudad en el interior del país</caption>
-            <thead>
-              <tr><th scope="col">Departamento / Ciudad</th><th scope="col">Dirección</th></tr>
-            </thead>
-            <tbody>
-              <tr><td class="lugar">ARTIGAS</td><td class="direccion">Av. Coronel Carlos Lecueder N° 533</td></tr>
-              <tr><td class="lugar">ANSINA</td><td class="direccion">Ruta 26 y Bvar. Artigas</td></tr>
-              <tr><td class="lugar">BELLA UNIÓN</td><td class="direccion">Gral. Fructuoso Rivera N° 1723 esq. San José</td></tr>
-              <tr><td class="lugar">CHUY</td><td class="direccion">Arroyo San Miguel N° 176</td></tr>
-              <tr><td class="lugar">CARMELO</td><td class="direccion">19 de Abril N°632</td></tr>
-              <tr><td class="lugar">COLONIA</td><td class="direccion">Intendente Suarez N°184 entre 18 de Julio y Gral. Flores</td></tr>
-              <tr><td class="lugar">DOLORES</td><td class="direccion">Dr. Adalberto Schuster N° 1275 esq. 18 de Julio</td></tr>
-              <tr><td class="lugar">DURAZNO</td><td class="direccion">Av. 19 De Abril N° 928</td></tr>
-              <tr><td class="lugar">FLORIDA</td><td class="direccion">Independencia 752 esq. Juan I. Cardoso</td></tr>
-              <tr><td class="lugar">FRAY BENTOS</td><td class="direccion">18 de Julio 2011 esq. Wilson Ferreira</td></tr>
-              <tr><td class="lugar">JUAN LACAZE</td><td class="direccion">Av. Artigas N° 465</td></tr>
-              <tr><td class="lugar">LASCANO</td><td class="direccion">Calle Rocha N°1169</td></tr>
-              <tr><td class="lugar">MALDONADO</td><td class="direccion">Sarandí N°1037 esq. Román Bergalli</td></tr>
-              <tr><td class="lugar">MELO</td><td class="direccion">Dr. Luis Alberto De Herrera N° 560 esq. Ansina</td></tr>
-              <tr><td class="lugar">MERCEDES</td><td class="direccion">Calle Colón N° 619</td></tr>
-              <tr><td class="lugar">MINAS</td><td class="direccion">25 De Mayo N° 579 Entre 18 De Julio Y Washinton Beltran</td></tr>
-              <tr><td class="lugar">MINAS DE CORRALES</td><td class="direccion">Av. Dr. Davison (al lado del BROU)</td></tr>
-              <tr><td class="lugar">PASO DE LOS TOROS</td><td class="direccion">Ángela B. de López N° 434</td></tr>
-              <tr><td class="lugar">PAYSANDÚ</td><td class="direccion">Calle Sarandí 1116 Bis esquina 19 de Abril</td></tr>
-              <tr><td class="lugar">PIRIÁPOLIS</td><td class="direccion">Av. Francisco Piria 920 esq. Tucumán</td></tr>
-              <tr><td class="lugar">PLAYA PASCUAL</td><td class="direccion">Zorrilla de San Martín esq. Av. Río de la Plata (Parada 7)</td></tr>
-              <tr><td class="lugar">RÍO BRANCO</td><td class="direccion">Virrey Arredondo N°1198</td></tr>
-              <tr><td class="lugar">RIVERA</td><td class="direccion">Av. Sarandí N°982 esq. Presidente Viera</td></tr>
-              <tr><td class="lugar">ROCHA</td><td class="direccion">25 de Agosto N°128 frente a Callejuela Jose Ribot</td></tr>
-              <tr><td class="lugar">SALTO</td><td class="direccion">Uruguay N° 1529</td></tr>
-              <tr><td class="lugar">SAN CARLOS</td><td class="direccion">Treinta Y Tres N° 1036 Entre Ituzaingó Y Alvariza</td></tr>
-              <tr><td class="lugar">SAN GREGORIO</td><td class="direccion">Calle Artigas N° 222 esq. Guerra</td></tr>
-              <tr><td class="lugar">SARANDÍ DEL YÍ</td><td class="direccion">Dr. Petrini esq. Sosa Bernadet</td></tr>
-              <tr><td class="lugar">SAN JOSÉ</td><td class="direccion">25 de Mayo N° 614</td></tr>
-              <tr><td class="lugar">TACUAREMBÓ</td><td class="direccion">Luis Batlle Berres N° 256 esq. Gral Flores</td></tr>
-              <tr><td class="lugar">TRANQUERAS</td><td class="direccion">Dr. Dellepiane S/N esq. Brasil Y Gral Rivera</td></tr>
-              <tr><td class="lugar">TRINIDAD</td><td class="direccion">Gral. Fructuoso Rivera N° 605 bis</td></tr>
-              <tr><td class="lugar">TREINTA Y TRES</td><td class="direccion">Pantaleón Artigas N° 1125</td></tr>
-              <tr><td class="lugar">VICHADERO</td><td class="direccion">Uruguay N° 172</td></tr>
-              <tr><td class="lugar">YOUNG</td><td class="direccion">18 De Julio N° 1932</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <p class="sin-resultados" id="sin-resultados" hidden>No se encontró ninguna dirección con ese criterio.</p>
-    </article>
+    </div>
   </main>
 
   <footer class="site-footer">
@@ -199,6 +136,9 @@
     </div>
   </footer>
 
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="vendor/leaflet-markercluster/leaflet.markercluster.js"></script>
+  <script src="datos/iglesias.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

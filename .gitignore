@@ -6,3 +6,8 @@ Desktop.ini
 
 # Servidor local / logs
 *.log
+
+# Pruebas y caché de desarrollo
+pruebas/
+scripts/cache_geocoding.json
+__pycache__/
