@@ -17,6 +17,8 @@ Sitio estático publicado en
   en bici y en transporte público.
 - Listado completo plegable con las 55 direcciones y enlaces profundos (`#rivera`,
   `#pando`, etc.).
+- Bloque **«Más recientes»** con las últimas 4 notas de la portada (título, foto, fecha y
+  clicks), como en el sitio original.
 - Diseño responsive (mapa arriba y panel tipo hoja inferior en móvil), impresión del
   listado y JSON-LD `Church` para buscadores.
 
@@ -50,6 +52,10 @@ universal-direcciones/
 El logo y las librerías se guardan localmente. La foto de la fachada se carga desde
 `universal.org.uy`, igual que en la página fuente. Los colores, la tipografía (Outfit)
 y el degradé azul del encabezado replican el tema SmartMag original.
+
+El bloque «Más recientes» es una copia estática de las 4 notas publicadas al momento
+de la réplica (diciembre de 2026); si la portada cambia, hay que actualizar esos enlaces
+en `index.html`.
 
 ## Datos y geocodificación
 
