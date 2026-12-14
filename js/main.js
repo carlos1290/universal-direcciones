@@ -419,13 +419,20 @@
         for (var i = 0; i < features.length; i++) {
           var f = features[i];
           if (!f.geometry || !f.geometry.coordinates) continue;
+          var p = f.properties || {};
+          var pais = String(p.countrycode || "").toUpperCase();
+          var nombrePais = String(p.country || "");
+          // Photon puede devolver direcciones homónimas de Argentina o Brasil
+          // que caen dentro del rectángulo aproximado de Uruguay.
+          if (pais && pais !== "UY") continue;
+          if (!pais && nombrePais && !/uruguay/i.test(nombrePais)) continue;
           var lon = f.geometry.coordinates[0];
           var lat = f.geometry.coordinates[1];
           if (!enUruguay(lat, lon)) continue;
           elegido = {
             lat: lat,
             lon: lon,
-            label: etiquetaPhoton(f.properties || {}) || texto
+            label: etiquetaPhoton(p) || texto
           };
           break;
         }
