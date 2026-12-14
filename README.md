@@ -18,7 +18,7 @@ Sitio estático publicado en
 - Listado completo plegable con las 55 direcciones y enlaces profundos (`#rivera`,
   `#pando`, etc.).
 - Bloque **«Más recientes»** con las últimas 4 notas de la portada (título, foto, fecha y
-  clicks), como en el sitio original.
+  clicks), en la columna derecha junto a la foto, como en el sitio original.
 - Diseño responsive (mapa arriba y panel tipo hoja inferior en móvil), impresión del
   listado y JSON-LD `Church` para buscadores.
 

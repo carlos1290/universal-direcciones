@@ -114,14 +114,30 @@ summary:focus-visible, [tabindex]:focus-visible {
 
 /* Contenido */
 .main { padding-top: 24px; padding-bottom: 10px; }
-.hero { margin: 0 0 22px; }
+
+/* Foto + columna lateral, y mapa a todo el ancho debajo */
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 350px;
+  grid-template-areas:
+    "hero lado"
+    "mapa mapa";
+  column-gap: 28px;
+  row-gap: 22px;
+  align-items: start;
+}
+.hero { grid-area: hero; margin: 0; }
+.mapa-seccion { grid-area: mapa; }
 .hero img {
   width: 100%;
   height: auto;
-  max-height: 300px;
   object-fit: cover;
   object-position: center 45%;
   display: block;
+}
+@media (min-width: 961px) {
+  .hero { align-self: stretch; }
+  .hero img { height: 100%; }
 }
 
 /* Mapa + panel */
@@ -450,9 +466,10 @@ summary:focus-visible, [tabindex]:focus-visible {
   font-weight: 600;
 }
 
-/* Más recientes */
+/* Más recientes (columna derecha, junto a la foto) */
 .recientes {
-  margin-top: 22px;
+  grid-area: lado;
+  margin-top: 0;
   background: #fff;
   border: 1px solid var(--border);
   padding: 18px 20px 20px;
@@ -478,13 +495,13 @@ summary:focus-visible, [tabindex]:focus-visible {
 }
 .recientes-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 18px 20px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
 }
 .post-mini {
   display: grid;
-  grid-template-columns: 104px minmax(0, 1fr);
-  gap: 10px;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 12px;
   align-items: start;
 }
 .post-mini-media {
@@ -541,12 +558,19 @@ summary:focus-visible, [tabindex]:focus-visible {
 
 /* Responsive */
 @media (max-width: 1150px) {
-  .recientes-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 28px; }
-  .post-mini { grid-template-columns: 140px minmax(0, 1fr); }
-  .post-mini h3 { font-size: 15px; }
+  .layout { grid-template-columns: minmax(0, 1fr) 320px; column-gap: 22px; }
+  .post-mini { grid-template-columns: 104px minmax(0, 1fr); }
 }
 
 @media (max-width: 960px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "hero"
+      "mapa"
+      "lado";
+    row-gap: 20px;
+  }
   .mapa-app {
     grid-template-columns: 1fr;
     height: auto;
@@ -560,7 +584,9 @@ summary:focus-visible, [tabindex]:focus-visible {
     border-top: 1px solid var(--border);
   }
   .listado-contenido { grid-template-columns: 1fr; }
-  .recientes-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .recientes-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 24px; }
+  .post-mini { grid-template-columns: 140px minmax(0, 1fr); }
+  .post-mini h3 { font-size: 15px; }
 }
 
 @media (max-width: 640px) {
@@ -589,6 +615,7 @@ summary:focus-visible, [tabindex]:focus-visible {
 @media print {
   .topbar, .site-header, .main-nav, .hero, .mapa-app, .site-footer { display: none !important; }
   body { background: #fff; }
+  .layout { display: block; }
   .listado { display: block; border: 0; padding: 0; }
   .listado[open] summary { display: none; }
   .listado-contenido { grid-template-columns: repeat(2, 1fr); }
