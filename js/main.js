@@ -261,9 +261,13 @@
   function mostrarInfoRuta(ig, metros, segundos) {
     if (!rutaInfoEl) return;
     var resumen = "";
-    if (typeof metros === "number" && metros > 0) {
-      resumen = '<p class="ruta-resumen"><strong>' + formatearDistancia(metros / 1000) + "</strong> · " +
-        formatearDuracion(segundos) + " en auto</p>";
+    if (typeof metros === "number" && metros >= 0) {
+      if (metros < 20) {
+        resumen = '<p class="ruta-resumen"><strong>Ya estás ahí</strong> · a menos de 20 m</p>';
+      } else {
+        resumen = '<p class="ruta-resumen"><strong>' + formatearDistancia(metros / 1000) + "</strong> · " +
+          formatearDuracion(segundos) + " en auto</p>";
+      }
     }
     var mapaHtml =
       '<h2>Ruta hasta ' + esc(ig.nombre) + "</h2>" +
@@ -321,7 +325,11 @@
         map.fitBounds(capaRuta.getBounds(), { padding: [40, 40] });
         iglesiaRuta = ig;
         mostrarInfoRuta(ig, ruta.distance, ruta.duration);
-        estado("Ruta lista: " + formatearDistancia(ruta.distance / 1000) + " hasta " + ig.nombre + ".");
+        if (ruta.distance < 20) {
+          estado("Ya estás en " + ig.nombre + ".");
+        } else {
+          estado("Ruta lista: " + formatearDistancia(ruta.distance / 1000) + " hasta " + ig.nombre + ".");
+        }
       })
       .catch(function () {
         clearTimeout(temporizador);
