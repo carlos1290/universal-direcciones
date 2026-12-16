@@ -5,6 +5,22 @@ página pública [universal.org.uy/direcciones](https://universal.org.uy/direcci
 Sitio estático publicado en
 <https://carlos1290.github.io/universal-direcciones/>.
 
+## Sobre este proyecto
+
+Es un **ejercicio técnico de réplica** de una página pública real, hecho para
+practicar mapas web, consumo de APIs y procesamiento de datos. **No es el
+sitio oficial** de la organización ni un trabajo encargado por ella: el diseño
+replica el tema del sitio fuente y las imágenes pertenecen a su titular (ver
+«Atribuciones y límites»).
+
+Lo que el proyecto agrega sobre la página original es desarrollo propio:
+
+- Búsqueda de la iglesia más cercana a una dirección, con geocodificación
+  (Photon, con Nominatim de respaldo) y ordenamiento por distancia.
+- Geolocalización del navegador y ruta dibujada sobre el mapa con OSRM.
+- Pipeline de datos en Python: geocodificación masiva con caché, verificación
+  de coordenadas y generación del JSON-LD `Church` que consume la página.
+
 ## Qué incluye
 
 - Mapa Leaflet + OpenStreetMap con las 55 iglesias, agrupadas por región y con popup
